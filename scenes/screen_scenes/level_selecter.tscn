@@ -1,0 +1,64 @@
+[gd_scene load_steps=3 format=3 uid="uid://phkd28h653k5"]
+
+[ext_resource type="Texture2D" uid="uid://cms3exbxh1j52" path="res://assets/scene_sprites/GOMSO_bartable.png" id="1_fufsn"]
+[ext_resource type="Texture2D" uid="uid://cxska50sqp2ni" path="res://assets/charecter_bodies/Charicter1/char1/head1.png" id="2_p1nwi"]
+
+[node name="level_selecter" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(568.5, 324)
+scale = Vector2(0.7402344, 0.63281244)
+texture = ExtResource("1_fufsn")
+
+[node name="Button" type="Button" parent="."]
+offset_left = 835.0
+offset_top = 370.0
+offset_right = 1032.0
+offset_bottom = 509.0
+
+[node name="Button2" type="Button" parent="."]
+offset_left = 835.0
+offset_top = 167.0
+offset_right = 1032.0
+offset_bottom = 306.0
+
+[node name="Button3" type="Button" parent="."]
+offset_left = 581.0
+offset_top = 370.0
+offset_right = 778.0
+offset_bottom = 509.0
+
+[node name="Button4" type="Button" parent="."]
+offset_left = 581.0
+offset_top = 167.0
+offset_right = 778.0
+offset_bottom = 306.0
+
+[node name="Button5" type="Button" parent="."]
+offset_left = 350.0
+offset_top = 370.0
+offset_right = 547.0
+offset_bottom = 509.0
+
+[node name="Button6" type="Button" parent="."]
+offset_left = 339.0
+offset_top = 167.0
+offset_right = 536.0
+offset_bottom = 306.0
+
+[node name="Button7" type="Button" parent="."]
+offset_left = 72.0
+offset_top = 370.0
+offset_right = 269.0
+offset_bottom = 509.0
+
+[node name="Button8" type="Button" parent="."]
+offset_left = 72.0
+offset_top = 167.0
+offset_right = 269.0
+offset_bottom = 306.0
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(176, 221)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_p1nwi")

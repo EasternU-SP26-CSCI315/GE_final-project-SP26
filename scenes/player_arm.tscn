@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://cg30jxi0agijc"]
+
+[ext_resource type="Script" uid="uid://bnhrjkm4swuy8" path="res://scripts/player_arm.gd" id="1_clxi7"]
+[ext_resource type="Texture2D" uid="uid://bnfuqdi1no3ge" path="res://assets/charecter_bodies/Charicter1/char1/arm1.png" id="2_2kv4w"]
+
+[node name="player_arm" type="Node2D"]
+script = ExtResource("1_clxi7")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(46, 30.999996)
+rotation = -1.6999507
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_2kv4w")
+
+[node name="BStart_pos" type="Node2D" parent="."]
+position = Vector2(79, 26)

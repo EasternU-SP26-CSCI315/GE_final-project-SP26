@@ -1,0 +1,630 @@
+[gd_scene load_steps=34 format=3 uid="uid://blueog4dc1pro"]
+
+[ext_resource type="Script" uid="uid://bnuo7txr4ak68" path="res://round_3.gd" id="1_0d0sr"]
+[ext_resource type="PackedScene" uid="uid://caffvavywikxx" path="res://scenes/bullet.tscn" id="2_3ibao"]
+[ext_resource type="Texture2D" uid="uid://chpu2ofhjeb08" path="res://assets/charecter_bodies/charicter1.0/head1.0-1.png.png" id="2_ax3kn"]
+[ext_resource type="Texture2D" uid="uid://cn3rt7wa4f3f4" path="res://assets/charecter_bodies/charicter1.0/torso1.png" id="3_uajd7"]
+[ext_resource type="Texture2D" uid="uid://dsqtb552y8pfb" path="res://assets/charecter_bodies/charicter1.0/waiste1.png" id="4_27l8g"]
+[ext_resource type="Texture2D" uid="uid://cvs78fhcen72" path="res://assets/charecter_bodies/charicter1.0/back_thigh1.png" id="5_3ibao"]
+[ext_resource type="Texture2D" uid="uid://dggo0wpmpny4v" path="res://assets/charecter_bodies/charicter1.0/back_shin1.0.png" id="6_kmfc0"]
+[ext_resource type="Texture2D" uid="uid://f0r157xfgsr1" path="res://assets/charecter_bodies/charicter1.0/arm1.0.png" id="7_ax3kn"]
+[ext_resource type="Script" uid="uid://d4lhvhqsmj4s6" path="res://player_arm.gd" id="7_uajd7"]
+[ext_resource type="AudioStream" uid="uid://qwu588iqtj26" path="res://assets/audio/pwlpl-gunshot-377279.mp3" id="9_27l8g"]
+[ext_resource type="Texture2D" uid="uid://i7h4kigoa3qv" path="res://assets/charecter_bodies/Charicter1/char1/neck1.png" id="11_rwkpc"]
+[ext_resource type="Texture2D" uid="uid://cxska50sqp2ni" path="res://assets/charecter_bodies/Charicter1/char1/head1.png" id="12_xfotb"]
+[ext_resource type="Texture2D" uid="uid://d8pgu6smnwiq" path="res://assets/charecter_bodies/Charicter1/char1/body1.png" id="13_n14nl"]
+[ext_resource type="Texture2D" uid="uid://2fiw74xw0s5v" path="res://assets/charecter_bodies/Charicter1/char1/FFleg1.png" id="14_xj7l7"]
+[ext_resource type="Texture2D" uid="uid://megs3e4ba8o0" path="res://assets/charecter_bodies/Charicter1/char1/FHleg1.png" id="15_xi5wr"]
+[ext_resource type="Texture2D" uid="uid://bnfuqdi1no3ge" path="res://assets/charecter_bodies/Charicter1/char1/arm1.png" id="16_xfotb"]
+[ext_resource type="PackedScene" uid="uid://ro16nq0rv1um" path="res://death_scene.tscn" id="17_n14nl"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_n14nl"]
+radius = 59.837757
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xi5wr"]
+size = Vector2(106.66666, 176.66666)
+
+[sub_resource type="Animation" id="Animation_xi5wr"]
+resource_name = "death_animations"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("player_BS:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(28.999992, 438.99997), Vector2(62.045, 435.35)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("player_BS:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.1501719770642629]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("player_BT:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(62, 364), Vector2(116.705, 417.96), Vector2(142.404, 447.371)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("player_BT:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 1.5323990832510215]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("player_waist:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(89, 337), Vector2(140.1, 389.45), Vector2(175.415, 465.62)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("player_waist:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.07679448708775011, 1.3788101090755203]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("player_torso:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(82, 247), Vector2(134.44, 297.72), Vector2(265.52, 441.82)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("player_torso:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 1.3788101090755203]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("player_head:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.5, 0.7, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(82, 161), Vector2(133.955, 210.655), Vector2(209.504, 263.113), Vector2(280.283, 331.398), Vector2(349.36, 430.215)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("player_head:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0, 1.6091935703387716]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("player_arm:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.3, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(89, 228), Vector2(142.015, 266.305), Vector2(296.265, 444.3)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("player_arm:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.3, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 1.6091935703387716, 2.988003679414293]
+}
+
+[sub_resource type="Animation" id="Animation_e2a7f"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("player_BS:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(28.999992, 438.99997)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("player_BS:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("player_BT:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(62, 364)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("player_BT:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("player_waist:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(89, 337)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("player_waist:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("player_torso:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(82, 247)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("player_torso:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("player_head:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(82, 161)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("player_head:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("player_arm:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(89, 228)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("player_arm:rotation")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_e2a7f"]
+_data = {
+&"RESET": SubResource("Animation_e2a7f"),
+&"death_animations": SubResource("Animation_xi5wr")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n14nl"]
+size = Vector2(89.65509, 168.9655)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xfotb"]
+radius = 69.74337
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xfotb"]
+size = Vector2(25.52295, 75.39639)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xj7l7"]
+size = Vector2(49.25476, 56.931396)
+
+[sub_resource type="Animation" id="Animation_xj7l7"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("enemy_arm:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_n14nl"]
+resource_name = "aim"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("enemy_arm:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.099999994),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.3439035240356338]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xi5wr"]
+_data = {
+&"RESET": SubResource("Animation_xj7l7"),
+&"aim": SubResource("Animation_n14nl")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_xfotb"]
+font_size = 40
+
+[sub_resource type="Gradient" id="Gradient_n14nl"]
+colors = PackedColorArray(0.24705882, 1, 1, 0.23529412, 0.45490196, 0.92156863, 1, 0.39215687)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_xj7l7"]
+gradient = SubResource("Gradient_n14nl")
+
+[sub_resource type="LabelSettings" id="LabelSettings_n14nl"]
+font_size = 55
+
+[node name="round_3" type="Node2D"]
+script = ExtResource("1_0d0sr")
+bullet = ExtResource("2_3ibao")
+
+[node name="player" type="Node" parent="."]
+
+[node name="player_head" type="Node2D" parent="player"]
+position = Vector2(82, 161)
+scale = Vector2(0.6, 0.6)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="player/player_head"]
+texture = ExtResource("2_ax3kn")
+
+[node name="player_head_area" type="Area2D" parent="player/player_head"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player/player_head/player_head_area"]
+shape = SubResource("CircleShape2D_n14nl")
+
+[node name="player_torso" type="Node2D" parent="player"]
+position = Vector2(82, 247)
+scale = Vector2(0.6, 0.6)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="player/player_torso"]
+texture = ExtResource("3_uajd7")
+
+[node name="player_torso_area" type="Area2D" parent="player/player_torso"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player/player_torso/player_torso_area"]
+position = Vector2(-1.6666412, 8.3333435)
+shape = SubResource("RectangleShape2D_xi5wr")
+
+[node name="player_FT" type="Node2D" parent="player"]
+position = Vector2(132, 401)
+metadata/_edit_group_ = true
+
+[node name="player_FT_area" type="Area2D" parent="player/player_FT"]
+
+[node name="player_FS" type="Node2D" parent="player"]
+position = Vector2(132, 446)
+metadata/_edit_group_ = true
+
+[node name="player_FS_area" type="Area2D" parent="player/player_FS"]
+
+[node name="player_BT" type="Node2D" parent="player"]
+position = Vector2(62, 364)
+scale = Vector2(0.53, 0.53)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="player/player_BT"]
+position = Vector2(32, 61)
+texture = ExtResource("5_3ibao")
+
+[node name="player_BS" type="Node2D" parent="player"]
+position = Vector2(28.999992, 438.99997)
+scale = Vector2(0.615, 0.615)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="player/player_BS"]
+position = Vector2(80, -64)
+scale = Vector2(0.735, 0.735)
+texture = ExtResource("6_kmfc0")
+
+[node name="player_waist" type="Node2D" parent="player"]
+position = Vector2(89, 337)
+scale = Vector2(0.195, 0.195)
+metadata/_edit_group_ = true
+
+[node name="player_waist_area" type="Area2D" parent="player/player_waist"]
+
+[node name="Sprite2D" type="Sprite2D" parent="player/player_waist"]
+texture = ExtResource("4_27l8g")
+
+[node name="player_arm" type="Node2D" parent="player"]
+position = Vector2(89, 228)
+scale = Vector2(0.515, 0.515)
+script = ExtResource("7_uajd7")
+
+[node name="Sprite2D" type="Sprite2D" parent="player/player_arm"]
+position = Vector2(149, -13)
+texture = ExtResource("7_ax3kn")
+
+[node name="bullet_start" type="Node2D" parent="player/player_arm"]
+position = Vector2(295.14563, -38.834953)
+
+[node name="player_animations" type="AnimationPlayer" parent="player"]
+libraries = {
+&"": SubResource("AnimationLibrary_e2a7f")
+}
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("9_27l8g")
+
+[node name="enemy" type="Node2D" parent="."]
+position = Vector2(1069, 273)
+scale = Vector2(0.58, 0.58)
+
+[node name="enemy_neck" type="Node2D" parent="enemy"]
+position = Vector2(-5.454529, -82.727264)
+scale = Vector2(0.16, 0.16)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="enemy/enemy_neck"]
+position = Vector2(-15, -216)
+texture = ExtResource("11_rwkpc")
+
+[node name="enemy_torso" type="Node2D" parent="enemy"]
+position = Vector2(-0.45458984, -16.727264)
+scale = Vector2(1.0000002, 1.0000002)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="enemy/enemy_torso"]
+position = Vector2(0, 4)
+texture = ExtResource("13_n14nl")
+flip_h = true
+
+[node name="ETorsoArea" type="Area2D" parent="enemy/enemy_torso"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy/enemy_torso/ETorsoArea"]
+position = Vector2(-9.890259, 6.3824463)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_n14nl")
+
+[node name="enemy_head" type="Node2D" parent="enemy"]
+position = Vector2(-21.454529, -192.72726)
+
+[node name="Sprite2D" type="Sprite2D" parent="enemy/enemy_head"]
+texture = ExtResource("12_xfotb")
+flip_h = true
+
+[node name="EHeadArea" type="Area2D" parent="enemy/enemy_head"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy/enemy_head/EHeadArea"]
+position = Vector2(0.76483375, 23.761726)
+shape = SubResource("CircleShape2D_xfotb")
+
+[node name="enemy_FS" type="Node2D" parent="enemy"]
+position = Vector2(-63.7931, 229.31033)
+scale = Vector2(1.555, 1.555)
+
+[node name="Sprite2D" type="Sprite2D" parent="enemy/enemy_FS"]
+position = Vector2(39.915787, -13.305246)
+texture = ExtResource("14_xj7l7")
+flip_h = true
+
+[node name="EFSArea" type="Area2D" parent="enemy/enemy_FS"]
+position = Vector2(-6.866455e-05, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy/enemy_FS/EFSArea"]
+position = Vector2(2.7618408, 22.175415)
+shape = SubResource("RectangleShape2D_xfotb")
+
+[node name="enemy_FT" type="Node2D" parent="enemy"]
+position = Vector2(12.068983, 112.06896)
+rotation = -0.24958208
+scale = Vector2(1.69, 1.69)
+
+[node name="Sprite2D" type="Sprite2D" parent="enemy/enemy_FT"]
+position = Vector2(-12, 48)
+texture = ExtResource("15_xi5wr")
+flip_h = true
+
+[node name="Area2D" type="Area2D" parent="enemy/enemy_FT"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="enemy/enemy_FT/Area2D"]
+position = Vector2(-32.187317, 4.4295654)
+shape = SubResource("RectangleShape2D_xj7l7")
+
+[node name="enemy_BT" type="Node2D" parent="enemy"]
+position = Vector2(42.54547, 86.272736)
+
+[node name="enemy_BS" type="Node2D" parent="enemy"]
+position = Vector2(68.54547, 164.27274)
+
+[node name="enemy_arm" type="Node2D" parent="enemy"]
+position = Vector2(13.793104, -82.75864)
+scale = Vector2(0.82, 0.82)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="enemy/enemy_arm"]
+position = Vector2(70.68966, 94.82759)
+texture = ExtResource("16_xfotb")
+flip_h = true
+
+[node name="enemy_aim" type="Node2D" parent="enemy/enemy_arm"]
+position = Vector2(-6.3078003, 395.29016)
+scale = Vector2(1.2195122, 1.2195122)
+
+[node name="enemy_bullet_start" type="Node2D" parent="enemy/enemy_arm"]
+position = Vector2(69.38604, 178.72162)
+
+[node name="enemy_animations" type="AnimationPlayer" parent="enemy"]
+libraries = {
+&"": SubResource("AnimationLibrary_xi5wr")
+}
+
+[node name="Label_timer" type="Label" parent="."]
+offset_left = 535.0
+offset_right = 685.0
+offset_bottom = 128.0
+label_settings = SubResource("LabelSettings_xfotb")
+
+[node name="death_scene" parent="." instance=ExtResource("17_n14nl")]
+visible = false
+position = Vector2(596, 195)
+
+[node name="win_scene" type="Node2D" parent="."]
+position = Vector2(584, 159)
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="win_scene"]
+scale = Vector2(4.8007817, 4.6484375)
+texture = SubResource("GradientTexture2D_xj7l7")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="win_scene"]
+offset_left = -154.0
+offset_top = -149.0
+offset_right = 154.0
+offset_bottom = 149.0
+
+[node name="Label" type="Label" parent="win_scene/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+label_settings = SubResource("LabelSettings_n14nl")
+
+[node name="Quit_button" type="Button" parent="win_scene/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "QUIT"
+
+[node name="MM_button" type="Button" parent="win_scene/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "MAIN MENU"
+
+[connection signal="body_entered" from="player/player_head/player_head_area" to="." method="_on_player_head_area_body_entered"]
+[connection signal="body_entered" from="player/player_torso/player_torso_area" to="." method="_on_player_torso_area_body_entered"]
+[connection signal="body_entered" from="enemy/enemy_torso/ETorsoArea" to="." method="_on_e_torso_area_body_entered"]
+[connection signal="body_entered" from="enemy/enemy_head/EHeadArea" to="." method="_on_e_head_area_body_entered"]
+[connection signal="body_entered" from="enemy/enemy_FS/EFSArea" to="." method="_on_efs_area_body_entered"]
+[connection signal="pressed" from="win_scene/VBoxContainer/Quit_button" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="win_scene/VBoxContainer/MM_button" to="." method="_on_mm_button_pressed"]

@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://ojuyo72ssgkb"]
+
+[ext_resource type="Script" uid="uid://dm8snsv8v2sk5" path="res://scenes/cahracter_scenes/bad_1_arm.gd" id="1_01y7g"]
+[ext_resource type="Texture2D" uid="uid://bnfuqdi1no3ge" path="res://assets/charecter_bodies/Charicter1/char1/arm1.png" id="2_01y7g"]
+
+[node name="bad1_arm" type="Node2D"]
+script = ExtResource("1_01y7g")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(38.000004, -57.000004)
+rotation = 1.2566371
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("2_01y7g")
+flip_v = true
+
+[node name="bad1_bullet_start" type="Node2D" parent="."]
+position = Vector2(75, -64)

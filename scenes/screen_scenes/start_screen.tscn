@@ -1,0 +1,77 @@
+[gd_scene load_steps=6 format=3 uid="uid://b6s8gp7ih2csu"]
+
+[ext_resource type="Texture2D" uid="uid://diwm2prl01pjt" path="res://assets/scene_sprites/Stand_off_BG-1-1.png (1).png" id="1_ncxyx"]
+[ext_resource type="Script" uid="uid://gcij560u1g2f" path="res://scenes/start_screen.gd" id="1_pevhg"]
+[ext_resource type="AudioStream" uid="uid://qwu588iqtj26" path="res://assets/audio/pwlpl-gunshot-377279.mp3" id="3_vxfmy"]
+[ext_resource type="Script" uid="uid://fp6gfh60nkjs" path="res://scenes/screen_scenes/highscore_text.gd" id="4_nnehv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ncxyx"]
+font_size = 25
+font_color = Color(1, 1, 0.6117647, 1)
+
+[node name="start_screen" type="Node2D"]
+script = ExtResource("1_pevhg")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(614.00006, 326)
+scale = Vector2(5, 5.015625)
+texture = ExtResource("1_ncxyx")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1153.0
+offset_bottom = 646.0
+
+[node name="Label" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 494.0
+offset_top = 65.0
+offset_right = 898.0
+offset_bottom = 131.0
+text = "Good Old mexican stand-off"
+label_settings = SubResource("LabelSettings_ncxyx")
+
+[node name="lvl_selector" type="Button" parent="Control"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 991.0
+offset_top = 374.0
+offset_right = 1116.0
+offset_bottom = 405.0
+text = "change Charicter"
+
+[node name="start_button" type="Button" parent="Control"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 991.0
+offset_top = 338.0
+offset_right = 1132.0
+offset_bottom = 369.0
+text = "start
+"
+
+[node name="Button" type="Button" parent="Control"]
+texture_filter = 1
+layout_mode = 0
+offset_left = 991.0
+offset_top = 410.0
+offset_right = 1133.0
+offset_bottom = 441.0
+text = "Quit"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_vxfmy")
+
+[node name="highscore_text" type="Label" parent="."]
+offset_left = 84.0
+offset_top = 65.0
+offset_right = 235.0
+offset_bottom = 121.0
+text = "high score = 0.0"
+script = ExtResource("4_nnehv")
+
+[connection signal="pressed" from="Control/lvl_selector" to="." method="_on_lvl_selector_pressed"]
+[connection signal="pressed" from="Control/start_button" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="Control/Button" to="." method="_on_button_pressed"]

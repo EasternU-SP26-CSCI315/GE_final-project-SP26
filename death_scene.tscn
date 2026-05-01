@@ -1,0 +1,48 @@
+[gd_scene load_steps=4 format=3 uid="uid://ro16nq0rv1um"]
+
+[ext_resource type="Script" uid="uid://b77ahev3n38er" path="res://death_scene.gd" id="1_bea04"]
+
+[sub_resource type="Gradient" id="Gradient_hlhj3"]
+colors = PackedColorArray(0, 0, 0, 0.27058825, 0, 0, 0, 0.49803922)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_bea04"]
+gradient = SubResource("Gradient_hlhj3")
+
+[node name="death_scene" type="Node2D"]
+script = ExtResource("1_bea04")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1.0000057, 0.9999924)
+scale = Vector2(1.328125, 390)
+texture = SubResource("GradientTexture1D_bea04")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -169.0
+offset_top = -192.0
+offset_right = 171.0
+offset_bottom = 195.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+layout_mode = 0
+offset_right = 339.0
+offset_bottom = 387.0
+
+[node name="Label" type="Label" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="q_button" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "QUIT"
+
+[node name="mm_button" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "Return to Main Menu
+"
+
+[connection signal="pressed" from="Control/VBoxContainer/q_button" to="." method="_on_q_button_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/mm_button" to="." method="_on_mm_button_pressed"]
